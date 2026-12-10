@@ -1,8 +1,8 @@
 # Configurations
 
-This directory stores reusable configuration files, separate from daily logs and tool explanations.
+This section contains reusable configuration files used by the SOC home lab.
 
-## Current Configuration
-- [Sysmon configuration notes](Sysmon/README.md)
+## Sysmon
+- [Sysmon configuration](Sysmon/sysmonconfig-olaf-hartong.xml)
 
-Review files before publishing. Remove credentials, secrets, and sensitive environment details.
+Keep configuration files separate from daily activity logs and tool descriptions.

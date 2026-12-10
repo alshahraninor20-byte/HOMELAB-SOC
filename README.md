@@ -7,12 +7,14 @@ A hands-on Security Operations Center (SOC) home lab combining Blue Team monitor
 ```text
 HOMELAB-SOC/
 ├── README.md
-├── Daily-Logs/
+├── Documentation/
 │   ├── Day-01/
 │   │   ├── README.md
+│   │   ├── Lab-Setup-Notes.md
 │   │   └── Screenshots/
 │   ├── Day-02/
 │   │   ├── README.md
+│   │   ├── Sysmon-Installation-Notes.md
 │   │   └── Screenshots/
 │   └── Day-03/
 │       ├── README.md
@@ -24,37 +26,33 @@ HOMELAB-SOC/
 │   ├── Ubuntu/
 │   ├── Kali-Linux/
 │   └── VirtualBox/
-├── Configurations/
-│   ├── Sysmon/
-│   ├── Splunk/
-│   └── Windows/
-└── Reports/
-    ├── Incident-Investigations/
-    ├── Security-Analysis/
-    └── Findings/
+├── Reports/
+│   ├── Incident-Investigations/
+│   ├── Security-Analysis/
+│   └── Findings/
+└── Configurations/
+    └── Sysmon/
 ```
 
-## Daily Logs
+## Documentation
 
-Each daily log records what was done, the tools actually used, and screenshots that provide evidence.
+Daily documentation is organized by day. Each day contains the work log and its related screenshots.
 
-- [Day 01 – Lab Environment Preparation](Daily-Logs/Day-01/README.md)
-- [Day 02 – Sysmon Installation and Configuration](Daily-Logs/Day-02/README.md)
-- [Day 03 – Daily Lab Log](Daily-Logs/Day-03/README.md)
+- [Day 01 – Lab Environment Setup](Documentation/Day-01/README.md)
+- [Day 02 – Sysmon Installation](Documentation/Day-02/README.md)
+- [Day 03 – Daily Log](Documentation/Day-03/README.md)
 
 ## Tools
 
-The `Tools/` directory contains separate documentation for Sysmon, Splunk, Windows, Ubuntu, Kali Linux, and VirtualBox.
-
-## Configurations
-
-The `Configurations/` directory stores reusable configuration files by platform or service. The Sysmon XML configuration is kept separately from daily logs and tool notes.
+Separate reference pages for the tools and platforms used in the lab are stored in `Tools/`.
 
 ## Reports
 
-- `Incident-Investigations/`: investigation reports based on collected evidence.
-- `Security-Analysis/`: analysis of security events, logs, and behaviors.
-- `Findings/`: documented findings and recommendations.
+Investigation reports, security analysis, and findings are stored in `Reports/`.
+
+## Configurations
+
+Reusable configuration files are stored separately in `Configurations/`, including the Sysmon XML configuration.
 
 ## Lab Status
 
