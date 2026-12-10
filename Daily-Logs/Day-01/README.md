@@ -13,7 +13,7 @@
 ## Screenshots
 The existing Day 01 evidence image is stored in the repository's current screenshot folder:
 
-![Windows lab screenshot](../../Screenshots/Day-01/Screenshot%202026-12-10%20033711.png)
+![Windows lab screenshot](Screenshots/Screenshot-01-Windows-VM.png)
 
 ## Outcome
 The Windows VM was available for the next stage. Record the Windows version and VM resources after verifying them.
