@@ -49,8 +49,8 @@ Each day has its own record containing:
 - **Tools Used:** tools actually used that day.
 - **Screenshots:** evidence supporting the documented work.
 
-- [Day 01 – Lab Environment Preparation](Documentation/Daily-Logs/Day-01/README.md)
-- [Day 02 – Sysmon Installation and Configuration](Documentation/Daily-Logs/Day-02/README.md)
+- [Day 01 – Lab Environment Preparation](Daily-Logs/Day-01/README.md)
+- [Day 02 – Sysmon Installation and Configuration](Daily-Logs/Day-02/README.md)
 
 Screenshots currently remain in the existing `Screenshots/` directory and are linked from the relevant daily log. They will only be moved after their contents and destination are verified.
 
