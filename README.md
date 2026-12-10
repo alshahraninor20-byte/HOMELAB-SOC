@@ -2,21 +2,6 @@
 
 A hands-on Security Operations Center (SOC) home lab combining Blue Team monitoring and authorized Red Team testing across Windows and Linux virtual machines.
 
-The repository is organized into three main work areas: daily activity logs, tool documentation, and configurations, with investigation reports kept separately.
-
-## Lab Architecture
-
-| System / Tool | Role | Progress |
-|---|---|---|
-| Windows VM | Monitored endpoint | In progress |
-| Sysmon | Windows endpoint telemetry | Installed; event collection validation is pending |
-| Olaf Hartong Sysmon Modular | Sysmon XML configuration | Configuration file stored; application/validation must be confirmed |
-| Ubuntu VM | Linux administration and log-analysis practice | Setup in progress |
-| Kali Linux VM | Authorized Red Team testing | Setup in progress |
-| Splunk Enterprise | SIEM for searching and investigating logs | Planned; installation/ingestion not yet confirmed |
-| VirtualBox | Hypervisor | In use |
-| PowerShell / Linux shell | System administration and lab commands | In use |
-
 ## Repository Structure
 
 ```text
@@ -26,7 +11,10 @@ HOMELAB-SOC/
 │   ├── Day-01/
 │   │   ├── README.md
 │   │   └── Screenshots/
-│   └── Day-02/
+│   ├── Day-02/
+│   │   ├── README.md
+│   │   └── Screenshots/
+│   └── Day-03/
 │       ├── README.md
 │       └── Screenshots/
 ├── Tools/
@@ -37,52 +25,58 @@ HOMELAB-SOC/
 │   ├── Kali-Linux/
 │   └── VirtualBox/
 ├── Configurations/
-│   └── Sysmon/
+│   ├── Sysmon/
+│   ├── Splunk/
+│   └── Windows/
 └── Reports/
-    └── Incident-Investigations/
+    ├── Incident-Investigations/
+    ├── Security-Analysis/
+    └── Findings/
 ```
 
-## 1. Daily Logs
+## Daily Logs
 
-Each day has its own record containing:
-- **What I Did:** tasks completed during that lab session.
-- **Tools Used:** tools actually used that day.
-- **Screenshots:** evidence supporting the documented work.
+Each daily log records what was done, the tools actually used, and screenshots that provide evidence.
 
 - [Day 01 – Lab Environment Preparation](Daily-Logs/Day-01/README.md)
 - [Day 02 – Sysmon Installation and Configuration](Daily-Logs/Day-02/README.md)
+- [Day 03 – Daily Lab Log](Daily-Logs/Day-03/README.md)
 
-Screenshots currently remain in the existing `Screenshots/` directory and are linked from the relevant daily log. They will only be moved after their contents and destination are verified.
+## Tools
 
-## 2. Tools
+The `Tools/` directory contains separate documentation for Sysmon, Splunk, Windows, Ubuntu, Kali Linux, and VirtualBox.
 
-The `Tools/` directory contains separate reference notes for each platform or utility: its purpose, role in this SOC lab, setup notes, and validation steps.
+## Configurations
 
-## 3. Configurations
+The `Configurations/` directory stores reusable configuration files by platform or service. The Sysmon XML configuration is kept separately from daily logs and tool notes.
 
-The `Configurations/` directory stores reusable configuration files. The Sysmon XML file is maintained separately from the daily activity logs and tool descriptions.
+## Reports
 
-## 4. Reports
+- `Incident-Investigations/`: investigation reports based on collected evidence.
+- `Security-Analysis/`: analysis of security events, logs, and behaviors.
+- `Findings/`: documented findings and recommendations.
 
-The `Reports/Incident-Investigations/` directory is reserved for investigation write-ups. Example scenarios include:
-- Brute Force / repeated failed logon investigation
-- Successful logon following repeated failures
-- Suspicious PowerShell activity
+## Lab Status
 
-A scenario template is not evidence that an incident occurred. Actual findings should only be added after collecting and reviewing lab events.
+| Component | Purpose | Status |
+|---|---|---|
+| Windows VM | Monitored endpoint | In use |
+| Sysmon | Windows endpoint telemetry | Installed; event collection validation pending |
+| Olaf Hartong Sysmon Modular | Sysmon XML configuration | Stored; application/validation to be confirmed |
+| Ubuntu VM | Linux administration and log-analysis practice | Setup in progress |
+| Kali Linux VM | Authorized Red Team testing | Setup in progress |
+| Splunk Enterprise | SIEM and log investigation | Planned; installation and ingestion not confirmed |
+| VirtualBox | Virtualization platform | In use |
 
-## Planned Log Flow
+## Planned Workflow
 
-1. Windows generates endpoint activity.
-2. Sysmon records supported Windows telemetry.
-3. Logs are reviewed locally in Windows Event Viewer.
-4. Splunk will be configured to receive and search the selected logs.
-5. Authorized test activity from the lab may be investigated from the Blue Team perspective.
+1. Generate endpoint activity in the isolated lab.
+2. Collect Windows telemetry using Sysmon.
+3. Review events in Windows Event Viewer.
+4. Configure Splunk to receive selected logs.
+5. Investigate controlled test activity from the Blue Team perspective.
+6. Document findings and response steps.
 
-## Safety and Evidence
+## Safety
 
-Use this lab only on systems you own or are explicitly authorized to test. Before publishing screenshots, logs, or configurations, remove passwords, tokens, personal usernames, public IP addresses, and other sensitive details.
-
-## Current Focus
-
-Validate the Sysmon service and event collection, continue preparing the Linux environments, and then configure Splunk log ingestion.
+All testing must remain within systems owned by the lab operator or explicitly authorized for testing. Sanitize screenshots, logs, and configuration files before publishing them.
