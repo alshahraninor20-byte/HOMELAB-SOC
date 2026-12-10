@@ -3,21 +3,23 @@
 ## Objective
 Prepare the Windows virtual machine that will act as the monitored endpoint in the SOC lab.
 
-## Environment
-- Hypervisor: Oracle VirtualBox
-- Guest: Windows VM
-- Shell: Windows PowerShell
-
-## Work log
+## What I Did
 - Prepared and started the Windows virtual machine.
 - Opened PowerShell for administrative setup tasks.
-- Prepared the endpoint for Sysmon installation.
+- Prepared the endpoint for the Sysmon stage.
 
-## Evidence
+## Tools Used
+- Oracle VirtualBox
+- Windows VM
+- Windows PowerShell
+
+## Screenshots
+The current Day 01 evidence image is stored in the repository's existing screenshot directory:
+
 ![Windows lab screenshot](../../../Screenshots/Day-01/Screenshot%202026-12-10%20033711.png)
 
-## Verification
-The Windows VM was available for the next stage. Record the exact Windows version and VM resources after checking them.
+## Outcome
+The Windows VM was available for the next stage. Record the Windows version and VM resources after verifying them.
 
-## Next step
-Install and validate Sysmon.
+## Next Step
+Install Sysmon and verify that its service and event log are working.
