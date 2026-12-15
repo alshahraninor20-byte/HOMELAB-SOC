@@ -12,7 +12,12 @@
 - Olaf Hartong Sysmon Modular XML
 
 ## Screenshots
-Add Day 2 screenshots in this folder and link them here.
+
+### Screenshot 1
+![Day 2 screenshot 1](./Screenshot%202026-12-15%20031551.png)
+
+### Screenshot 2
+![Day 2 screenshot 2](./Screenshot%202026-12-15%20031603.png)
 
 ## Verification Still Required
 - [ ] Confirm the Sysmon service is installed and running.
